@@ -1,2 +1,2 @@
 ###### Esta es una Cabecera referenciada
-* Aqui va todo el contenido *
+*Aqui va todo el contenido*
